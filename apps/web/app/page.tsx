@@ -1505,22 +1505,71 @@ export default function LandingPage() {
           © 2026 OpsCord · Built for DevOps teams · Seed Stage
         </span>
         <div style={{ display: 'flex', gap: 20 }}>
-          {['GitHub', 'Twitter', 'Docs', 'Contact'].map((l) => (
-            <a
-              key={l}
-              href="#"
-              style={{
-                fontSize: 13,
-                color: 'var(--muted)',
-                textDecoration: 'none',
-                transition: 'color 0.2s',
-              }}
-              onMouseEnter={(e) => (e.currentTarget.style.color = '#f1f5f9')}
-              onMouseLeave={(e) => (e.currentTarget.style.color = 'var(--muted)')}
-            >
-              {l}
-            </a>
-          ))}
+          <a
+            href="https://github.com/probably-ABHINAV/OPSCORD"
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{
+              fontSize: 13,
+              color: 'var(--muted)',
+              textDecoration: 'none',
+              transition: 'color 0.2s',
+            }}
+            onMouseEnter={(e) => (e.currentTarget.style.color = '#f1f5f9')}
+            onMouseLeave={(e) => (e.currentTarget.style.color = 'var(--muted)')}
+          >
+            GitHub
+          </a>
+
+          <a
+            href="https://twitter.com/OPSCORD"
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{
+              fontSize: 13,
+              color: 'var(--muted)',
+              textDecoration: 'none',
+              transition: 'color 0.2s',
+            }}
+            onMouseEnter={(e) => (e.currentTarget.style.color = '#f1f5f9')}
+            onMouseLeave={(e) => (e.currentTarget.style.color = 'var(--muted)')}
+          >
+            Twitter
+          </a>
+
+          <a
+            href="https://github.com/probably-ABHINAV/OPSCORD/tree/main/docs"
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{
+              fontSize: 13,
+              color: 'var(--muted)',
+              textDecoration: 'none',
+              transition: 'color 0.2s',
+            }}
+            onMouseEnter={(e) => (e.currentTarget.style.color = '#f1f5f9')}
+            onMouseLeave={(e) => (e.currentTarget.style.color = 'var(--muted)')}
+          >
+            Docs
+          </a>
+
+          <button
+            type="button"
+            style={{
+              fontSize: 13,
+              color: 'var(--muted)',
+              background: 'transparent',
+              border: 'none',
+              padding: 0,
+              cursor: 'pointer',
+              textDecoration: 'none',
+              transition: 'color 0.2s',
+            }}
+            onMouseEnter={(e) => (e.currentTarget.style.color = '#f1f5f9')}
+            onMouseLeave={(e) => (e.currentTarget.style.color = 'var(--muted)')}
+          >
+            Contact
+          </button>
         </div>
       </footer>
     </>
